@@ -46,6 +46,8 @@ DefinitionBlock ("Dsdt.aml", "DSDT", 2, "RKCP  ", "RK3588  ", 2)
     include ("Usb3Host0.asl")
     include ("Usb3Host1.asl")
 
+    include ("Thermal.asl")
+
     Scope (I2C7) {
       include ("Es8388.asl")
     }
